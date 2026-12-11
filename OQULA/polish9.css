@@ -1,0 +1,21 @@
+/* A light-only reading surface, even when the surrounding app uses its dark theme. */
+:root{color-scheme:only light!important}
+#bkEl,#bkEl .book-page,#bkEl .bp-content{color-scheme:only light!important;forced-color-adjust:none!important}
+html body #view #bkEl #bpL,html body #view #bkEl #bpR{background-color:#fffaf1!important;background-image:linear-gradient(90deg,#f0e4d4 0%,#fffaf1 6%,#fffaf1 94%,#e9dac8 100%)!important;color:#302820!important;filter:none!important;mix-blend-mode:normal!important;isolation:isolate}
+html body #view #bkEl #bpL::before,html body #view #bkEl #bpR::before{opacity:.07!important;mix-blend-mode:normal!important}
+html body #view #bkEl .bp-content,html body #view #bkEl .bp-content *{color:#302820!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important}
+html body #view #bkEl .bp-content .w:hover{background:#f5de99!important}
+html body #view #bkEl .bp-num{color:#755d4a!important}
+.ai8-log{overscroll-behavior:contain;overflow-anchor:auto;contain:layout paint;min-height:145px;max-height:clamp(180px,35vh,390px)}
+.fmsg{animation:oq9-message .22s ease-out both;white-space:normal}.fmsg-body{white-space:pre-wrap;overflow-wrap:anywhere}.mascot-stage8 img.talking{animation:none!important}.ai8-status #aiConnection{overflow-wrap:anywhere;max-width:100%}.ai8-input textarea{min-width:0}.ai8-log .fmsg{flex-shrink:0}
+@keyframes oq9-message{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.fmsg{animation:none!important}}
+#langBtn{display:inline-flex!important;align-items:center;justify-content:center;min-width:36px;font-size:11px;font-weight:800}
+/* Image-like canvas keeps paper and ink unchanged even under browser force-dark. The DOM text is still selectable and clickable. */
+#bkEl .oq9-paper-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;border-radius:inherit;display:block}
+html body #view #bkEl .book-page.oq9-painted .bp-content{z-index:4;background:transparent!important}
+html body #view #bkEl .book-page.oq9-painted .bp-content,html body #view #bkEl .book-page.oq9-painted .bp-content *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important}
+html body #view #bkEl .book-page.oq9-painted .bp-content .w:hover{background:#f0bb3860!important}
+html body #view #bkEl .book-page.oq9-painted .bp-content ::selection{background:#b795e866!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html body #view #bkEl .book-page.oq9-painted .bp-num{z-index:4;color:transparent!important;-webkit-text-fill-color:transparent!important}
+#bkEl .paper-ribbon{z-index:7!important}
